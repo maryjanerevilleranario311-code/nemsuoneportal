@@ -1,0 +1,89 @@
+# ──────────────────────────────────────────────
+# Secrets & credentials — never commit these
+# ──────────────────────────────────────────────
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+*.key
+*.pem
+secrets/
+
+# ──────────────────────────────────────────────
+# Python / Django
+# ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+*.whl
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+db.sqlite3-wal
+db.sqlite3-shm
+media/
+staticfiles/
+
+# ──────────────────────────────────────────────
+# Node / React / Vite
+# ──────────────────────────────────────────────
+node_modules/
+dist/
+.npm
+*.tgz
+.cache/
+.parcel-cache/
+.vite/
+
+# ──────────────────────────────────────────────
+# IDE & OS
+# ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ──────────────────────────────────────────────
+# Logs
+# ──────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+
+# ──────────────────────────────────────────────
+# Project-specific — do not commit
+# ──────────────────────────────────────────────
+test_accounts.txt
+add_academic_data.py
+add_subjects_data.py
+.claude/
+
+# Local scratch / data (not for repo)
+_design_ref/
+admin_redesign_extracted.html
+*.sqlite3.backup-*
+.agents/
+nemsuoneportal.zip
+landing_design_temp.txt
+reg_ref.html
+*.zip
+
+# Sensitive deployment credentials — never commit
+SUPERUSER.txt
